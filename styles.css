@@ -1,0 +1,54 @@
+body{
+    background-color:antiquewhite;
+}
+
+.site-header{
+    background-color: cornflowerblue;
+    
+}
+
+.wrapper{
+    max-width: 600px;
+    margin: 0 auto;
+} 
+
+.box{
+    width: 60px;
+    height: 60px;
+    background-color: cadetblue;
+    position: absolute;
+    top:0px;
+    right: 20px;
+}
+
+.header-nav{
+    background-color: cyan;
+    
+}
+
+.header-nav-list{
+    display: flex;
+    list-style-type: none;
+    padding: 0px;
+    justify-content: space-around;
+
+}
+.has-dropdown{position: relative;}
+
+.header-link{
+    background-color: rgb(242, 198, 0);
+    padding: 10px;
+    display: block;
+
+}
+
+
+
+.drop-down{
+    background-color: darksalmon;
+    position: absolute;
+    display: none;
+    
+}
+
+.has-dropdown:hover .drop-down{display: block;}
